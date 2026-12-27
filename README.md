@@ -86,10 +86,10 @@
       <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Chrome_MV3-0d1117?style=flat-square&logo=googlechrome&logoColor=white" />
     </td>
     <td align="center" width="420" valign="top">
-      <img src="assets/projects/omnitools.png" width="34" /><br>
-      <a href="https://github.com/danbenba/OmniTools"><b>OmniTools</b></a><br><br>
-      Where it all started: a suite of <b>Windows utilities</b><br>(debloater, tweaks, drivers, Office installer…)<br>to run all kinds of scripts in one click.<br><br>
-      <img src="https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=dotnet&logoColor=white" /> <img src="https://img.shields.io/badge/Windows-0d1117?style=flat-square&logo=windows&logoColor=white" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/overthale-dark.svg" /><img src="assets/projects/overthale-light.svg" width="34" alt="Overthale" /></picture><br>
+      <a href="https://overthale.com"><b>Overthale</b></a><br><br>
+      A <b>SaaS software studio</b>: we design, build<br>and launch simple, fast and reliable web apps,<br>from idea to product. <a href="https://github.com/overthale">@overthale</a><br><br>
+      <img src="https://img.shields.io/badge/SaaS-0d1117?style=flat-square" /> <img src="https://img.shields.io/badge/overthale.com-0d1117?style=flat-square&logo=googlechrome&logoColor=white" />
     </td>
   </tr>
 </table>
